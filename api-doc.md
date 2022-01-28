@@ -1,10 +1,11 @@
 
-## 
-### 接口地址
-**127.0.0.1:9000/admin/app-list**
+# 应用列表
 
-### 请求参数
-```
+## 接口地址
+**POST 127.0.0.1:9000/admin/app-list**
+
+## 请求参数
+```json
 {
     "pageNum":1,
     "pageSize":10,
@@ -13,8 +14,8 @@
 }
 ```
 
-### 接口响应
-```
+## 接口响应
+```json
 {
 	"code": 200,
 	"data": {
@@ -45,5 +46,41 @@
 		"total": 2,
 		"page": 1
 	}
+}
+```
+
+
+
+# 服务器列表
+## 接口地址
+**`GET 127.0.0.1:9000/server/list`**
+
+## 请求参数
+
+// TODO V1: 暂时可以获取服务器列表信息 
+
+## 接口响应
+
+```json
+{
+	"code": 200,
+	"data": [
+		{
+			"serverType": "Mac OS X",
+			"availableProcessors": 8,
+			"arch": "x86_64",
+			"systemLoadAverage": "2.87548828125",
+			"userName": "gaolei",
+			"userCountry": "CN",
+			"sunManagementCompile": "HotSpot 64-Bit Tiered Compilers",
+			"jvmName": "Java HotSpot(TM) 64-Bit Server VM",
+			"jvmInfo": "mixed mode",
+			"diskTotal": "233.47 GB",
+			"diskFree": "16.14 GB",
+			"diskThreshold": "10.00 MB",
+			"systemCpuUsage": "0.1286031042128603",
+			"serverHost": "192.168.50.154"
+		}
+	]
 }
 ```
