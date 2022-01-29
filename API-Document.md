@@ -84,3 +84,79 @@
 	]
 }
 ```
+
+# 异常日志列表
+
+## 接口地址
+**POST localhost:9000/admin/exception/pageList**
+
+
+## 请求参数
+
+|  参数   | 类型  | 选项 |
+|  ----  | ----  | ---- |
+| pageNum  | int |  必填 |
+| pageSize  | int | 必填 |
+| className | string | 非必填 |
+| method | string | 非必填 |
+
+
+
+## 接口响应
+```json
+{
+	"data": {
+		"logList": [
+			{
+				"id": 1,
+				"traceId": "",
+				"clientId": "",
+				"clientAddress": "",
+				"message": "502:Bad gateway",
+				"className": "com.yj.monitor.admin.controller.TestController",
+				"methodName": "test",
+				"stackTrace": "[{\"className\":\"com.yj.monitor.admin.controller.TestController\",\"fileName\":\"TestController.java\",\"lineNumber\":24,\"methodName\":\"test\",\"nativeMethod\":false},{\"className\":\"sun.reflect.NativeMethodAccessorImpl\",\"fileName\":\"NativeMethodAccessorImpl.java\",\"lineNumber\":-2,\"methodName\":\"invoke0\",\"nativeMethod\":true},{\"className\":\"sun.reflect.NativeMethodAccessorImpl\",\"fileName\":\"NativeMethodAccessorImpl.java\",\"lineNumber\":62,\"methodName\":\"invoke\",\"nativeMethod\":false},{\"className\":\"sun.reflect.DelegatingMethodAccessorImpl\",\"fileName\":\"DelegatingMethodAccessorImpl.java\",\"lineNumber\":43,\"methodName\":\"invoke\",\"nativeMethod\":false},{\"className\":\"java.lang.reflect.Method\",\"fileName\":\"Method.java\",\"lineNumber\":498,\"methodName\":\"invoke\",\"nativeMethod\":false},{\"className\":\"org.springframework.web.method.support.InvocableHandlerMethod\",\"fileName\":\"InvocableHandlerMethod.java\",\"lineNumber\":205,\"methodName\":\"doInvoke\",\"nativeMethod\":false},{\"className\":\"org.springframework.web.method.support.InvocableHan",
+				"createTime": "2022-01-29T06:16:22.000+00:00",
+				"updateTime": "2022-01-29T06:16:22.000+00:00",
+				"isDeleted": 0
+			},
+			{
+				"id": 2,
+				"traceId": "",
+				"clientId": "",
+				"clientAddress": "",
+				"message": "502:Bad gateway",
+				"className": "com.yj.monitor.admin.controller.TestController",
+				"methodName": "test",
+				"stackTrace": "[{\"className\":\"com.yj.monitor.admin.controller.TestController\",\"fileName\":\"TestController.java\",\"lineNumber\":24,\"methodName\":\"test\",\"nativeMethod\":false},{\"className\":\"sun.reflect.NativeMethodAccessorImpl\",\"fileName\":\"NativeMethodAccessorImpl.java\",\"lineNumber\":-2,\"methodName\":\"invoke0\",\"nativeMethod\":true},{\"className\":\"sun.reflect.NativeMethodAccessorImpl\",\"fileName\":\"NativeMethodAccessorImpl.java\",\"lineNumber\":62,\"methodName\":\"invoke\",\"nativeMethod\":false},{\"className\":\"sun.reflect.DelegatingMethodAccessorImpl\",\"fileName\":\"DelegatingMethodAccessorImpl.java\",\"lineNumber\":43,\"methodName\":\"invoke\",\"nativeMethod\":false},{\"className\":\"java.lang.reflect.Method\",\"fileName\":\"Method.java\",\"lineNumber\":498,\"methodName\":\"invoke\",\"nativeMethod\":false},{\"className\":\"org.springframework.web.method.support.InvocableHandlerMethod\",\"fileName\":\"InvocableHandlerMethod.java\",\"lineNumber\":205,\"methodName\":\"doInvoke\",\"nativeMethod\":false},{\"className\":\"org.springframework.web.method.support.InvocableHan",
+				"createTime": "2022-01-29T06:16:34.000+00:00",
+				"updateTime": "2022-01-29T06:16:34.000+00:00",
+				"isDeleted": 0
+			},
+			{
+				"id": 3,
+				"traceId": "",
+				"clientId": "",
+				"clientAddress": "",
+				"message": "502:Bad gateway",
+				"className": "com.yj.monitor.admin.controller.TestController",
+				"methodName": "test",
+				"stackTrace": "[{\"className\":\"com.yj.monitor.admin.controller.TestController\",\"fileName\":\"TestController.java\",\"lineNumber\":24,\"methodName\":\"test\",\"nativeMethod\":false},{\"className\":\"sun.reflect.NativeMethodAccessorImpl\",\"fileName\":\"NativeMethodAccessorImpl.java\",\"lineNumber\":-2,\"methodName\":\"invoke0\",\"nativeMethod\":true},{\"className\":\"sun.reflect.NativeMethodAccessorImpl\",\"fileName\":\"NativeMethodAccessorImpl.java\",\"lineNumber\":62,\"methodName\":\"invoke\",\"nativeMethod\":false},{\"className\":\"sun.reflect.DelegatingMethodAccessorImpl\",\"fileName\":\"DelegatingMethodAccessorImpl.java\",\"lineNumber\":43,\"methodName\":\"invoke\",\"nativeMethod\":false},{\"className\":\"java.lang.reflect.Method\",\"fileName\":\"Method.java\",\"lineNumber\":498,\"methodName\":\"invoke\",\"nativeMethod\":false},{\"className\":\"org.springframework.web.method.support.InvocableHandlerMethod\",\"fileName\":\"InvocableHandlerMethod.java\",\"lineNumber\":205,\"methodName\":\"doInvoke\",\"nativeMethod\":false},{\"className\":\"org.springframework.web.method.support.InvocableHan",
+				"createTime": "2022-01-29T06:16:40.000+00:00",
+				"updateTime": "2022-01-29T06:16:40.000+00:00",
+				"isDeleted": 0
+			}
+		],
+		"page": 1,
+		"total": 3
+	}
+}
+```
+
+
+
+
+
+
+
+
