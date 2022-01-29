@@ -1,4 +1,54 @@
 
+# 线程信息统计曲线  
+https://echarts.apache.org/examples/zh/editor.html?c=line-smooth  
+## 接口地址
+
+**POST localhost:9000/admin/thread/polyline**  
+
+
+## 请求参数
+
+| 参数 | 类型 | 选项 |
+| ---- | ---- | ---- |
+| fromDate | date |  默认14天前 |
+| toDate | date | 默认当前时间 |
+
+## 接口响应
+
+```json
+{
+  "code": 200,
+  "data": {
+    "createTime": [
+      "2022-01-25T10:22:32.000+00:00",
+      "2022-01-25T10:23:05.000+00:00",
+      "2022-01-28T06:54:41.000+00:00"
+    ],
+    "totalStartThreadCount": [
+      101,
+      173,
+      376
+    ],
+    "threadCount": [
+      21,
+      26,
+      39
+    ],
+    "peakCount": [
+      21,
+      27,
+      40
+    ],
+    "daemonCount": [
+      16,
+      21,
+      24
+    ]
+  }
+}
+```
+
+
 # 应用列表
 
 ## 接口地址
